@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Highlight Tool</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h3>Simple Highlight Tool</h3>
+  <p>Instructions: <br>
+    1. Highlight text you want to annotate. <br>
+    2. Choose a color and add a note if needed. <br>
+    3. Click "Highlight Selected Text" or "Add Note to Selected Text". <br>
+    4. Delete or clear highlights and notes as needed. <br>
+  </p>
+  <select id="colorSelect">
+    <option value="yellow">Yellow</option>
+    <option value="red">Red</option>
+    <option value="green">Green</option>
+    <option value="blue">Blue</option>
+    <option value="pink">Pink</option>
+  </select>
+  <input type="text" id="noteInput" placeholder="Enter note">
+  <button id="highlightBtn">Highlight Selected Text</button>
+  <button id="addNoteBtn">Add Note to Selected Text</button>
+  <button id="deleteBtn">Delete Selected Highlight</button>
+  <button id="clearBtn">Clear All Highlights and Notes</button>
+  <script src="popup.js"></script>
+</body>
+</html>
